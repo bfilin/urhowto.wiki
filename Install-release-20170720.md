@@ -26,7 +26,7 @@ gmake install
 
 ***
 
-**Install ajaxUpload mail and other libs**
+**Install ajaxUpload mail and other libs**   
 git clone <URL>   
 cd <DIR>   
 autoreconf -i  
