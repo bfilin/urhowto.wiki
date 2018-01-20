@@ -30,7 +30,7 @@ gmake install
 git clone URL   
 cd DIR   
 autoreconf -i  
-./configure
+./configure   
 gmake  
 gmake install  
 
