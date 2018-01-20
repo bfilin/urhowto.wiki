@@ -1,4 +1,4 @@
-## urhowto wiki for freebsd jail
+## urhowto wiki for freebsd jail (release 20170720)
 
 **1) install mlton and then point gcc:**  
  ln -s /usr/local/bin/gcc6 /usr/local/bin/gcc  
