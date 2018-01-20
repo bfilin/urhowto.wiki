@@ -1,9 +1,9 @@
 ## urhowto wiki for freebsd jail
 
-**1) install mlton and then point gcc:  **  
+**1) install mlton and then point gcc:**  
  ln -s /usr/local/bin/gcc6 /usr/local/bin/gcc  
 
-**2) Download git clone https://github.com/urweb/urweb  **  
+**2) Download git clone https://github.com/urweb/urweb**  
 fetch http://www.impredicative.com/ur/urweb-20170720.tgz  
 tar zxvf urweb-20170720.tgz  
 
