@@ -1,7 +1,7 @@
 ## install urweb in freebsd jail (release 20170720)
 
 **1) install mlton and then point gcc:**  
- pkg install mlton
+ pkg install mlton    
  ln -s /usr/local/bin/gcc6 /usr/local/bin/gcc  
 
 **2) Download**  
