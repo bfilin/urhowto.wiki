@@ -23,3 +23,14 @@ gmake
 gmake tests  
 gmake install  
 
+
+***
+
+**Install ajaxUpload mail and other libs**
+git clone <URL>   
+cd <DIR>   
+autoreconf -i  
+./configure
+gmake  
+gmake install  
+
